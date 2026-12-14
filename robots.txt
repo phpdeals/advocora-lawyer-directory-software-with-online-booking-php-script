@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/advocora-lawyer-directory-software-with-online-booking-php-script/sitemap.xml
